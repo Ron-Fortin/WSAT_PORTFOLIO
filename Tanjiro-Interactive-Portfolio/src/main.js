@@ -432,100 +432,56 @@ if (transition) {
    UNIVERSAL SAMURAI BREATHING MODE
 ===================================== */
 
+/* =====================================
+   UNIVERSAL SAMURAI BREATHING MODE
+===================================== */
+
 const breathingToggle = document.getElementById('breathing-toggle');
 
 function setBreathingMode(mode) {
-    document.querySelector('.moon-navbar')?.setAttribute('data-mode', mode);
+    const safeMode = mode === 'light' ? 'light' : 'dark';
+    const navbar = document.querySelector('.moon-navbar');
 
-    document.body.dataset.mode = mode;
+    document.body.dataset.mode = safeMode;
+    if (navbar) navbar.dataset.mode = safeMode;
 
-    const isDay = mode === 'light';
-    
     if (breathingToggle) {
+        const isDay = safeMode === 'light';
 
-        breathingToggle.setAttribute('type', 'button');
         breathingToggle.setAttribute('aria-pressed', String(isDay));
-
         breathingToggle.setAttribute(
             'aria-label',
             isDay ? 'Switch to night mode' : 'Switch to day mode'
         );
-
-        const icon = breathingToggle.querySelector('.toggle-icon');
-        const label = breathingToggle.querySelector('.toggle-label');
-
-        if (icon) {
-            icon.textContent = isDay ? '☀' : '☾';
-        }
-
-        if (label) {
-            label.textContent = isDay ? 'DAY MODE' : 'NIGHT MODE';
-        }
     }
 
-    localStorage.setItem('samurai-breathing-mode', mode);
+    try {
+        localStorage.setItem('samurai-breathing-mode', safeMode);
+    } catch (error) {
+        console.warn('Unable to save breathing mode preference:', error);
+    }
 }
 
-const breathingToggle = document.getElementById('breathing-toggle');
+let savedMode = 'dark';
 
-function setBreathingMode(mode) {
-    const navbar = document.querySelector('.moon-navbar');
-
-    if (!navbar) return;
-
-    navbar.dataset.mode = mode;
-
-    breathingToggle.setAttribute(
-        'aria-pressed',
-        String(mode === 'light')
-    );
-
-    breathingToggle.setAttribute(
-        'aria-label',
-        mode === 'light'
-            ? 'Switch to night mode'
-            : 'Switch to day mode'
-    );
-
-    localStorage.setItem('samurai-breathing-mode', mode);
+try {
+    savedMode = localStorage.getItem('samurai-breathing-mode') || 'dark';
+} catch (error) {
+    console.warn('Unable to read breathing mode preference:', error);
 }
-
-const savedMode =
-    localStorage.getItem('samurai-breathing-mode') || 'dark';
 
 setBreathingMode(savedMode);
 
-breathingToggle?.addEventListener('click', () => {
-    const currentMode =
-        document.querySelector('.moon-navbar').dataset.mode;
-
-    setBreathingMode(currentMode === 'dark' ? 'light' : 'dark');
-});
-
-// Load saved mode
-const savedMode =
-    localStorage.getItem('samurai-breathing-mode') || 'dark';
-
-setBreathingMode(savedMode);
-
-// Button click
 if (breathingToggle) {
-
     breathingToggle.addEventListener('click', (event) => {
-
         event.preventDefault();
         event.stopPropagation();
 
-        const newMode =
+        const nextMode =
             document.body.dataset.mode === 'dark' ? 'light' : 'dark';
 
-        setBreathingMode(newMode);
-
-        console.log('Current mode:', newMode);
+        setBreathingMode(nextMode);
     });
-
-} else {
-    console.warn('Breathing toggle button was not found!');
 }
 
 /* =====================================
