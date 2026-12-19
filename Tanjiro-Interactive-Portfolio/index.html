@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#080e20">
+    <title>RobFortin | Interactive Portfolio</title>
+
+    <link rel="stylesheet" href="src/style.css">
+</head>
+
+<body class="theme-water">
+
+<div id="app">
+
+    <!-- =====================================
+         CINEMATIC INTRO
+    ====================================== -->
+
+    <div id="intro-screen">
+
+        <video id="intro-video" autoplay muted playsinline>
+            <source src="" type="video/mp4">
+        </video>
+
+        <div class="intro-overlay"></div>
+
+        <div class="video-intro-title">
+            <span>ROB FORTIN PRESENTS</span>
+            <h1>THE JOURNEY BEGINS</h1>
+            <p>The Wanderer</p>
+        </div>
+
+        <div class="intro-content">
+
+            <span class="intro-subtitle">A NEW JOURNEY BEGINS</span>
+
+            <h1>ROB FORTIN</h1>
+
+            <div class="intro-line"></div>
+
+            <span class="intro-description">
+                ENTER A WORLD OF CREATIVITY, TECHNOLOGY AND DISCOVERY.
+            </span>
+
+            <button id="enter-portfolio" type="button">
+                ENTER MY WORLD ↗
+            </button>
+
+            <small>WATER BREATHING · FIRST FORM</small>
+
+            <p>WELCOME, TRAVELER.</p>
+
+        </div>
+
+    </div>
+
+
+    <!-- =====================================
+         MOONLIT JAPANESE HOMEPAGE
+    ====================================== -->
+
+    <div class="moonlit-world">
+
+        <!-- BACKGROUND ATMOSPHERE -->
+
+        <div class="night-sky"></div>
+        <div class="moon-clouds"></div>
+
+        <!-- DISTANT MOON -->
+
+        <div class="background-moon"></div>
+
+        <!-- MOUNTAINS -->
+
+        <div class="mountain-layer mountain-back"></div>
+        <div class="mountain-layer mountain-front"></div>
+
+        <!-- JAPANESE LANDSCAPE -->
+
+        <div class="japanese-landscape">
+
+            <div class="torii-gate">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+
+            <div class="pagoda-silhouette"></div>
+
+        </div>
+
+        <!-- CHERRY BLOSSOMS -->
+
+        <div class="sakura-branch sakura-left"></div>
+        <div class="sakura-branch sakura-right"></div>
+
+        <!-- FLOATING PETALS -->
+
+        <div class="petal-field" aria-hidden="true">
+            <span class="petal petal-1"></span>
+            <span class="petal petal-2"></span>
+            <span class="petal petal-3"></span>
+            <span class="petal petal-4"></span>
+            <span class="petal petal-5"></span>
+            <span class="petal petal-6"></span>
+            <span class="petal petal-7"></span>
+            <span class="petal petal-8"></span>
+            <span class="petal petal-9"></span>
+            <span class="petal petal-10"></span>
+        </div>
+
+
+        <!-- =====================================
+             HEADER
+        ====================================== -->
+
+        <header class="navbar moon-navbar">
+
+            <a href="index.html" class="logo">
+                ROBI<span>FORTIN.</span>
+            </a>
+
+            <nav>
+                <a href="index.html"
+                   data-element="water"
+                   class="active">Home</a>
+
+                <a href="about.html"
+                   data-element="fire">About</a>
+
+                <a href="gallery.html"
+                   data-element="wind">Gallery</a>
+
+                <a href="videos.html"
+                   data-element="mist">Videos</a>
+
+                <a href="designs.html"
+                   data-element="thunder">Designs</a>
+
+                <a href="achievements.html"
+                   data-element="stone">Achievements</a>
+
+                <a href="career.html"
+                   data-element="sun">Career</a>
+            </nav>
+
+            <!-- REALISTIC MOON THEME BUTTON -->
+
+            <button
+                id="breathing-toggle"
+                class="moon-toggle"
+                type="button"
+                aria-label="Switch to day mode"
+                aria-pressed="false">
+
+                <span class="moon-surface"></span>
+
+            </button>
+
+        </header>
+
+
+        <!-- =====================================
+             HERO SECTION
+        ====================================== -->
+
+        <main class="hero moon-hero">
+
+             
+            <section class="hero-text moon-hero-text">
+
+                <div class="hero-index">
+                    <span>01</span>
+                    <span class="hero-index-line"></span>
+                    <span>THE BEGINNING</span>
+                </div>
+
+                <p class="eyebrow">
+                    WELCOME TO MY DIGITAL WORLD
+                </p>
+
+                <h1>
+                    DREAM
+                    <span>DEVELOPER</span>
+                </h1>
+
+                <div class="moon-divider"></div>
+
+                <p class="description">
+                    An aspiring IT professional turning ideas into
+                    digital experiences through creativity, code,
+                    and continuous discovery.
+                </p>
+
+                <div class="hero-actions">
+
+                    <a href="about.html"
+                       class="explore-btn"
+                       data-element="fire">
+
+                        DISCOVER MY JOURNEY
+                        <span>↗</span>
+
+                    </a>
+
+                    <a href="designs.html"
+                       class="secondary-explore-btn"
+                       data-element="thunder">
+
+                        EXPLORE MY WORK
+
+                    </a>
+
+                </div>
+
+                <div class="hero-caption">
+                    <span>創造</span>
+                    <p>CREATIVITY · TECHNOLOGY · DISCOVERY</p>
+                </div>
+
+            </section>
+
+
+            <!-- TANJIRO 3D CHARACTER -->
+
+            <section class="character-area moon-character-area">
+
+                <div class="character-moon-glow"></div>
+
+                <div class="character-orbit orbit-one"></div>
+                <div class="character-orbit orbit-two"></div>
+
+                <div id="character"></div>
+
+                <div class="character-caption">
+                    <span>01 / THE WANDERER</span>
+                    <p>THE JOURNEY OF A CREATOR</p>
+                </div>
+
+            </section>
+
+
+            <!-- SIDE INFORMATION -->
+
+            <div class="side-text">
+                INTERACTIVE EXPERIENCE — 2026
+            </div>
+
+            <div class="scroll-indicator">
+                <span></span>
+                SCROLL TO EXPLORE
+            </div>
+
+        </main>
+
+
+        <!-- =====================================
+             FOOTER
+        ====================================== -->
+
+        <section class="water-footer moon-footer">
+
+            <div class="water-decoration water-ring-one"></div>
+            <div class="water-decoration water-ring-two"></div>
+            <div class="water-decoration water-glow"></div>
+
+            <div class="theme-footer-content">
+
+                <span>ROBIFORTIN PORTFOLIO</span>
+
+                <h2>THE JOURNEY CONTINUES</h2>
+
+                <p>
+                    Every journey begins with a single step.
+                    Keep dreaming, creating, and discovering.
+                </p>
+
+            </div>
+
+            <div class="dawn-line"></div>
+
+            <span class="dawn-footer-motto">
+                DREAM. DISCOVER. BEGIN.
+            </span>
+
+            <div class="footer-bottom">
+                <p>© 2026 RobFortin. All Rights Reserved.</p>
+            </div>
+
+        </section>
+
+    </div>
+
+
+    <!-- =====================================
+         CUSTOM SWORD CURSOR
+    ====================================== -->
+
+    <div class="custom-cursor">⚔</div>
+
+
+    <!-- =====================================
+         ELEMENTAL TRANSITION
+    ====================================== -->
+
+    <div id="elemental-transition">
+
+        <div class="split-panel panel-left"></div>
+        <div class="split-panel panel-right"></div>
+
+        <div class="water-wave wave-one"></div>
+        <div class="water-wave wave-two"></div>
+        <div class="water-wave wave-three"></div>
+
+        <div class="slash-line"></div>
+        <div class="screen-crack"></div>
+        <div class="crack-glow"></div>
+
+        <div class="elemental-title"></div>
+
+    </div>
+
+</div>
+
+<script type="importmap">
+{
+  "imports": {
+    "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+    "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+  }
+}
+</script>
+
+<!-- Main JavaScript -->
+<script type="module" src="./src/main.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Designs | Interactive Portfolio</title>
+
+  <link rel="stylesheet" href="/src/style.css">
+</head>
+
+<body class="theme-thunder">
+
+  <div id="app">
+
+    <!-- NAVIGATION -->
+    <header class="navbar moon-navbar">
+
+      <a href="index.html" class="logo">
+          ROBI<span>FORTIN.</span>
+      </a>
+
+      <nav>
+          <a href="index.html" data-element="water">Home</a>
+          <a href="about.html" data-element="fire">About</a>
+          <a href="gallery.html" data-element="wind">Gallery</a>
+          <a href="videos.html" data-element="mist">Videos</a>
+          <a href="designs.html" data-element="thunder" class="active">Designs</a>
+          <a href="achievements.html" data-element="stone">Achievements</a>
+          <a href="career.html" data-element="sun">Career</a>
+      </nav>
+
+      <button
+          id="breathing-toggle"
+          class="moon-toggle"
+          type="button"
+          aria-label="Switch to day mode"
+          aria-pressed="false">
+
+          <span class="moon-surface"></span>
+
+      </button>
+
+    </header>
+
+    <!-- DESIGNS SECTION -->
+    <main class="inner-page">
+
+      <section class="about-container">
+
+        <div class="about-heading">
+          <p class="eyebrow">CREATIVITY AND IMAGINATION</p>
+
+          <h1>
+            MY <span>DESIGNS</span>
+          </h1>
+
+          <p class="subtitle">
+            Visual concepts, graphics, and digital creations.
+          </p>
+        </div>
+
+        <!-- DESIGN GRID -->
+
+      </section>
+      <section class="mist-designs">
+
+            <div class="design-showcase">
+
+                <div class="design-track">
+
+                <div class="design-slide active">
+                    <img src="public/images/web.jpg" alt="Graphic design project">
+                    <div class="slide-content">
+                    <span>01 / GRAPHICS</span>
+                    <h3>VISUAL IDENTITY</h3>
+                    <p>Creative Web composition.</p>
+                    </div>
+                </div>
+
+                <div class="design-slide">
+                    <img src="public/images/movie.jpg" alt="Website design project">
+                    <div class="slide-content">
+                    <span>02 / WEB DESIGN</span>
+                    <h3>DIGITAL INTERFACE</h3>
+                    <p>Modern digital experiences.</p>
+                    </div>
+                </div>
+
+                <div class="design-slide">
+                    <img src="public/images/map.jpg" alt="Digital artwork">
+                    <div class="slide-content">
+                    <span>03 / DIGITAL ART</span>
+                    <h3>CREATIVE VISION</h3>
+                    <p>Artistic ideas and imagination.</p>
+                    </div>
+                </div>
+
+                <div class="design-slide">
+                    <img src="public/images/promotional.jpg" alt="Creative design project">
+                    <div class="slide-content">
+                    <span>04 / GRAPHICS</span>
+                    <h3>DESIGN EXPERIMENT</h3>
+                    <p>Exploring visual creativity.</p>
+                    </div>
+                </div>
+
+                </div>
+
+            </div>
+
+            <div class="design-instruction">
+                <span>←</span>
+                MOVE YOUR CURSOR TO EXPLORE
+                <span>→</span>
+            </div>
+
+        </section>
+    </main>
+
+    <section class="thunder-footer">
+
+      <div class="thunder-lightning thunder-lightning-one"></div>
+      <div class="thunder-lightning thunder-lightning-two"></div>
+      <div class="thunder-lightning thunder-lightning-three"></div>
+
+      <div class="thunder-footer-content">
+
+        <div class="thunder-symbol">
+            <span>雷</span>
+        </div>
+
+        <span class="thunder-footer-label">
+            ROBFORTIN 
+        </span>
+
+        <h2>CREATION<br><span>BREATHING</span></h2>
+
+        <p>FIRST FORM: THE ART OF CREATION</p>
+
+        <div class="thunder-line"></div>
+
+        <span class="thunder-footer-motto">
+          CREATE. DESIGN. STRIKE.
+        </span>
+
+      </div>
+
+      <div class="thunder-footer-bottom">
+          <p>© 2026 RobFortin. All Rights Reserved.</p>
+      </div>
+
+    </section>
+
+    <!-- CUSTOM CURSOR -->
+    <div class="custom-cursor">⚔</div>
+
+    <!-- UNIVERSAL TRANSITION -->
+    <div id="elemental-transition">
+        <div class="split-panel panel-left"></div>
+        <div class="split-panel panel-right"></div>
+
+        <div class="water-wave wave-one"></div>
+        <div class="water-wave wave-two"></div>
+        <div class="water-wave wave-three"></div>
+
+        <div class="slash-line"></div>
+        <div class="screen-crack"></div>
+        <div class="crack-glow"></div>
+
+        <div class="elemental-title"></div>
+        </div>
+
+    </div>
+
+  <script type="importmap">
+{
+  "imports": {
+    "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+    "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+  }
+}
+</script>
+
+<!-- SHARED WEBSITE INTERACTIONS -->
+<script type="module" src="/src/main.js"></script>
+
+<!-- GALLERY INTERACTIONS -->
+<script type="module" src="/src/designs.js"></script>
+
+</body>
+</html>

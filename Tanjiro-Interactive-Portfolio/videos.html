@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Video Archive | Robi Portfolio</title>
+
+    <link rel="stylesheet" href="/src/style.css">
+</head>
+
+<body class="videos-page">
+
+    <!-- NAVIGATION -->
+    <header class="navbar moon-navbar">
+
+        <a href="index.html" class="logo">
+            ROBI<span>FORTIN.</span>
+        </a>
+
+        <nav>
+            <a href="index.html" data-element="water">Home</a>
+            <a href="about.html" data-element="fire">About</a>
+            <a href="gallery.html" data-element="wind">Gallery</a>
+            <a href="videos.html" data-element="mist" class="active">Videos</a>
+            <a href="designs.html" data-element="thunder">Designs</a>
+            <a href="achievements.html" data-element="stone">Achievements</a>
+            <a href="career.html" data-element="sun">Career</a>
+        </nav>
+
+        <button
+            id="breathing-toggle"
+            class="moon-toggle"
+            type="button"
+            aria-label="Switch to day mode"
+            aria-pressed="false">
+            <span class="moon-surface"></span>
+        </button>
+
+    </header>
+
+
+    <main>
+
+        <!-- CINEMATIC HERO -->
+        <section class="cinema-hero">
+
+            <div class="cinema-background"></div>
+            <div class="cinema-overlay"></div>
+
+            <div class="cinema-content">
+
+                <span class="cinema-subtitle">
+                    霞 • MIST BREATHING
+                </span>
+
+                <h1>
+                    BEYOND<br>
+                    THE <span>FRAME.</span>
+                </h1>
+
+                <p>
+                    Every moment tells a story.
+                    Every experience becomes a memory.
+                </p>
+
+                <a href="#featured-film" class="cinema-button">
+                    EXPLORE MY FILMS <span>↗</span>
+                </a>
+
+            </div>
+
+            <div class="cinema-side-text">
+                PERSONAL VIDEO ARCHIVE / 2026
+            </div>
+
+            <div class="cinema-scroll">
+                SCROLL TO DISCOVER ↓
+            </div>
+
+        </section>
+
+
+        <!-- FEATURED FILM -->
+        <section class="featured-film" id="featured-film">
+
+            <div class="film-player cinema-player" id="cinemaPlayer">
+
+                <video
+                    id="mainVideo"
+                    playsinline
+                    controls
+                    preload="auto"
+                    poster="/images/profile.jpg">
+                    <source src="public/videos/IT.mp4" type="video/mp4">
+                </video>
+
+                <div class="cinema-intro" id="cinemaIntro">
+                    <span>ROB FORTIN PRESENTS</span>
+                    <h2>A DAY IN MY LIFE</h2>
+                    <p>AS AN IT STUDENT </p>
+
+                    <button id="enterCinema">
+                        WATCH
+                    </button>
+                </div>
+
+            </div>
+
+                <div class="film-information">
+
+                    <span class="film-number">FILM NO. 001</span>
+
+                    <h2>LEVEL UP:</h2>
+                    <h3>THE JOURNEY OF AN IT STUDENT</h3>
+
+                    <div class="film-divider"></div>
+
+                    <p>
+                        A Day in My Life as an IT Student at USLT.
+                        A personal documentary about my daily routine,
+                        academic experiences, challenges, and journey
+                        as an Information Technology student.
+                    </p>
+
+                    <div class="film-meta">
+                        <span>DOCUMENTARY</span>
+                        <span>STUDENT LIFE</span>
+                        <span>2026</span>
+                    </div>
+
+                    <div class="film-quote">
+                        "Every line of code is another step
+                        toward the future."
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- VIDEO COLLECTION -->
+        <section class="film-archive">
+
+            <div class="section-intro">
+                <span>02 — PERSONAL COLLECTION</span>
+                <h2>THE FILM <span>ARCHIVE</span></h2>
+                <p>A COLLECTION OF MY EXPERIENCES AND CREATIONS</p>
+            </div>
+
+
+            <div class="archive-grid1">
+
+                <!-- FILM 002 -->
+                <article class="archive-card">
+
+                    <div class="archive-poster">
+                        <img src="public/images/Eat.jpg" alt="School memories">
+
+                        <span class="archive-index">002</span>
+                    </div>
+
+                    <div class="archive-info">
+                        <span>STUDENT LIFE / 2026</span>
+                        <h3>CAMPUS CHRONICLES</h3>
+                        <p>Memories and experiences from school.</p>
+                    </div>
+
+                </article>
+
+
+                <!-- FILM 003 -->
+                <article class="archive-card1">
+
+                    <div class="archive-poster">
+                        <img src="public/images/code.jpg" alt="IT project">
+
+                        <span class="archive-index">003</span>
+                    </div>
+
+                    <div class="archive-info">
+                        <span>TECHNOLOGY / 2026</span>
+                        <h3>BEHIND THE CODE</h3>
+                        <p>A look into my programming and development journey.</p>
+                    </div>
+
+                </article>
+
+
+                <!-- FILM 004 -->
+                <article class="archive-card1">
+
+                    <div class="archive-poster">
+                        <img src="public/images/Sleep.jpg" alt="Personal creative experience">
+
+                        <span class="archive-index">004</span>
+                    </div>
+
+                    <div class="archive1-info">
+                        <span>CREATIVE / 2026</span>
+                        <h3>MOMENTS IN MOTION</h3>
+                        <p>Personal memories captured through video.</p>
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- CINEMATIC ENDING -->
+        <section class="cinema-ending">
+
+            <span>霞 • FINAL SCENE</span>
+
+            <h2>EVERY JOURNEY<br>HAS A <span>STORY.</span></h2>
+
+            <p>
+                This is only one chapter of my journey.
+                More experiences, more challenges, and more stories await.
+            </p>
+
+            <a href="about.html" data-element="fire">
+                BACK TO MY STORY ↗
+            </a>
+
+        </section>
+
+    </main>
+
+    <div class="custom-cursor">⚔</div>
+
+    <!-- TRANSITION -->
+    <div id="elemental-transition">
+        <div class="split-panel panel-left"></div>
+        <div class="split-panel panel-right"></div>
+        <div class="slash-line"></div>
+        <div class="screen-crack"></div>
+        <div class="crack-glow"></div>
+        <div class="elemental-title"></div>
+    </div>
+
+
+    <section class="life-footer">
+
+        <div class="life-decoration life-decoration-one"></div>
+        <div class="life-decoration life-decoration-two"></div>
+        <div class="life-decoration life-decoration-three"></div>
+
+        <div class="life-footer-content">
+
+            <span>ROBFORTIN • VIDEO ARCHIVE</span>
+
+            <h2>LIFE<br><span>BREATHING</span></h2>
+
+            <p>FIRST FORM: A DAY IN MY LIFE.</p>
+
+            <div class="life-line"></div>
+
+            <span class="life-footer-motto">
+                LIVE. EXPERIENCE. REPLAY.
+            </span>
+
+        </div>
+
+        <div class="life-footer-bottom">
+            <p>© 2026 RobFortin. All Rights Reserved.</p>
+        </div>
+
+    </section>
+
+
+    <script type="module" src="/src/main.js"></script>
+    <script type="module" src="/src/videos.js"></script>
+
+    <script type="importmap">
+    {
+    "imports": {
+        "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+        "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+    }
+    }
+    </script>
+
+    <script type="module" src="js/main.js"></script>
+
+</body>
+</html>

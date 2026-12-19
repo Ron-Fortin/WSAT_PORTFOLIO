@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gallery | Interactive Portfolio</title>
+
+  <link rel="stylesheet" href="/src/style.css">
+</head>
+<body class="theme-wind">
+
+<div id="app">
+
+  <header class="navbar moon-navbar">
+
+      <a href="index.html" class="logo">
+          ROBI<span>FORTIN.</span>
+      </a>
+
+      <nav>
+          <a href="index.html" data-element="water">Home</a>
+          <a href="about.html" data-element="fire">About</a>
+          <a href="gallery.html" data-element="wind" class="active">Gallery</a>
+          <a href="videos.html" data-element="mist">Videos</a>
+          <a href="designs.html" data-element="thunder">Designs</a>
+          <a href="achievements.html" data-element="stone">Achievements</a>
+          <a href="career.html" data-element="sun">Career</a>
+      </nav>
+
+      <button
+          id="breathing-toggle"
+          class="moon-toggle"
+          type="button"
+          aria-label="Switch to day mode"
+          aria-pressed="false">
+
+          <span class="moon-surface"></span>
+
+      </button>
+
+  </header>
+
+  <main class="inner-page">
+    <section class="wind-archive">
+
+      <div class="archive-heading">
+          <span class="archive-kicker">風 • WIND BREATHING / PERSONAL DATABASE</span>
+          <h1>THE MEMORY <span>ARCHIVE.</span></h1>
+          <p>Every image holds a story. Search through my journey.</p>
+      </div>
+
+      <!-- SEARCH TERMINAL -->
+      <div class="archive-terminal">
+
+          <div class="terminal-top">
+              <span>PERSONAL DATABASE</span>
+              <span class="terminal-status">● SYSTEM ONLINE</span>
+          </div>
+
+          <label class="archive-search">
+              <span>⌕</span>
+              <input
+                  type="search"
+                  id="archiveSearch"
+                  placeholder="Search memories, school, projects..."
+                  autocomplete="off">
+              <kbd>SEARCH</kbd>
+          </label>
+
+          <div class="archive-controls">
+
+              <div class="archive-filters">
+                  <button class="archive-filter active" data-filter="all">ALL RECORDS</button>
+                  <button class="archive-filter" data-filter="personal">PERSONAL</button>
+                  <button class="archive-filter" data-filter="academic">ACADEMIC</button>
+                  <button class="archive-filter" data-filter="projects">PROJECTS</button>
+                  <button class="archive-filter" data-filter="creative">FRIENDS</button>
+              </div>
+
+              <button id="randomMemory" class="random-memory">
+                  ✦ RANDOM MEMORY
+              </button>
+
+          </div>
+
+          <div class="archive-information">
+              <span id="archiveCount">04 RECORDS FOUND</span>
+              <span>ARCHIVE ID: RB-2026</span>
+          </div>
+
+      </div>
+
+      <!-- MEMORY CARDS -->
+      <div class="archive-grid" id="archiveGrid">
+
+          <article class="archive-card"
+              data-category="personal"
+              data-search="personal memories moments life experience">
+
+              <div class="archive-image">
+                  <img src="public/images/travel.jpg" alt="Personal memory">
+                  <span class="archive-number">001</span>
+                  <button class="archive-view" type="button">VIEW RECORD ↗</button>
+              </div>
+
+              <div class="archive-card-info">
+                  <span>PERSONAL / MEMORY</span>
+                  <h3>DUBAI</h3>
+                  <p>UAE TOUR AT MIRACLE GARDEN</p>
+              </div>
+              
+
+          </article>
+
+          <article class="archive-card"
+              data-category="personal"
+              data-search="personal memories moments life experience">
+
+              <div class="archive-image">
+                  <img src="public/images/travel1.jpg" alt="Personal memory">
+                  <span class="archive-number">001</span>
+                  <button class="archive-view" type="button">VIEW RECORD ↗</button>
+              </div>
+
+              <div class="archive-card-info">
+                  <span>PERSONAL / MEMORY</span>
+                  <h3>BAGUIO</h3>
+                  <p>Boating in Baguio at Burnham Lake inside Burnham Park</p>
+              </div>
+
+          </article>
+
+          <article class="archive-card"
+              data-category="personal"
+              data-search="personal memories moments life experience">
+
+              <div class="archive-image">
+                  <img src="public/images/family.jpg" alt="Personal memory">
+                  <span class="archive-number">001</span>
+                  <button class="archive-view" type="button">VIEW RECORD ↗</button>
+              </div>
+
+              <div class="archive-card-info">
+                  <span>PERSONAL / MEMORY</span>
+                  <h3>HONGKONG</h3>
+                  <p>3d photo set madness 3d adventure, located on level 1 of the peak tower at victoria peak in hong kong</p>
+              </div>
+              
+
+          </article>
+
+          <article class="archive-card"
+              data-category="personal"
+              data-search="personal memories moments life experience">
+
+              <div class="archive-image">
+                  <img src="public/images/myGirl.jpg" alt="Personal memory">
+                  <span class="archive-number">001</span>
+                  <button class="archive-view" type="button">VIEW RECORD ↗</button>
+              </div>
+
+              <div class="archive-card-info">
+                  <span>PERSONAL / MEMORY</span>
+                  <h3>SAMYUPSAL</h3>
+                  <p>Dinner Date With her</p>
+              </div>
+              
+
+          </article>
+
+          <article class="archive-card"
+              data-category="academic"
+              data-search="academic school university student education learning">
+
+              <div class="archive-image">
+                  <img src="public/images/Seminar.jpg" alt="Academic experience">
+                  <span class="archive-number">002</span>
+                  <button class="archive-view" type="button">VIEW RECORD ↗</button>
+              </div>
+
+              <div class="archive-card-info">
+                  <span>ACADEMIC / EDUCATION</span>
+                  <h3>SEMINAR</h3>
+                  <p>During AWS BUILDER GROUP seminar of sir. Thor Remiendo.</p>
+              </div>
+
+          </article>
+
+          <article class="archive-card"
+              data-category="academic"
+              data-search="academic school university student education learning">
+
+              <div class="archive-image">
+                  <img src="public/images/Research.jpg" alt="Academic experience">
+                  <span class="archive-number">002</span>
+                  <button class="archive-view" type="button">VIEW RECORD ↗</button>
+              </div>
+
+              <div class="archive-card-info">
+                  <span>ACADEMIC / EDUCATION</span>
+                  <h3>RESEARCH</h3>
+                  <p>At the library doing Research</p>
+              </div>
+
+          </article>
+
+          <article class="archive-card"
+              data-category="academic"
+              data-search="academic school university student education learning">
+
+              <div class="archive-image">
+                  <img src="public/images/Film.jpg" alt="Academic experience">
+                  <span class="archive-number">002</span>
+                  <button class="archive-view" type="button">VIEW RECORD ↗</button>
+              </div>
+
+              <div class="archive-card-info">
+                  <span>ACADEMIC / EDUCATION</span>
+                  <h3>FILM</h3>
+                  <p>At Sitio filming a Scene</p>
+              </div>
+
+          </article>
+
+          <article class="archive-card"
+              data-category="academic"
+              data-search="academic school university student education learning">
+
+              <div class="archive-image">
+                  <img src="public/images/goldenRatio.jpg" alt="Academic experience">
+                  <span class="archive-number">002</span>
+                  <button class="archive-view" type="button">VIEW RECORD ↗</button>
+              </div>
+
+              <div class="archive-card-info">
+                  <span>ACADEMIC / EDUCATION</span>
+                  <h3>GOLDEN RATION</h3>
+                  <p>Finding Golden Ratio around school for learning task in multimedia</p>
+              </div>
+
+          </article>
+
+          <article class="archive-card"
+              data-category="projects"
+              data-search="projects programming coding development information technology">
+
+              <div class="archive-image">
+                  <img src="public/images/poster.jpg" alt="IT project">
+                  <span class="archive-number">003</span>
+                  <button class="archive-view" type="button">VIEW RECORD ↗</button>
+              </div>
+
+              <div class="archive-card-info">
+                  <span>PROJECTS / TECHNOLOGY</span>
+                  <h3>POSTER</h3>
+                  <p>Digital Trailer Poster for movie trailer</p>
+              </div>
+
+          </article>
+
+          <article class="archive-card"
+              data-category="projects"
+              data-search="projects programming coding development information technology">
+
+              <div class="archive-image">
+                  <img src="public/images/promotional.jpg" alt="IT project">
+                  <span class="archive-number">003</span>
+                  <button class="archive-view" type="button">VIEW RECORD ↗</button>
+              </div>
+
+              <div class="archive-card-info">
+                  <span>PROJECTS / TECHNOLOGY</span>
+                  <h3>PROMOTIONAL</h3>
+                  <p>Promotional Poster for IT/CS Department in USLT</p>
+              </div>
+
+          </article>
+          
+          <article class="archive-card"
+              data-category="projects"
+              data-search="projects programming coding development information technology">
+
+              <div class="archive-image">
+                  <img src="public/images/movie.jpg" alt="IT project">
+                  <span class="archive-number">003</span>
+                  <button class="archive-view" type="button">VIEW RECORD ↗</button>
+              </div>
+
+              <div class="archive-card-info">
+                  <span>PROJECTS / TECHNOLOGY</span>
+                  <h3>MOVIE</h3>
+                  <p>Another Movie poster</p>
+              </div>
+
+          </article>
+
+          <article class="archive-card"
+              data-category="creative"
+              data-search="creative design artwork graphics imagination">
+
+              <div class="archive-image">
+                  <img src="public/images/friend.jpg" alt="Creative artwork">
+                  <span class="archive-number">004</span>
+                  <button class="archive-view" type="button">VIEW RECORD ↗</button>
+              </div>
+
+              <div class="archive-card-info">
+                  <span>BARKADA FEELS</span>
+                  <h3>GONZAGA</h3>
+                  <p>Creative ideas, visual experiments, and inspiration.</p>
+              </div>
+
+          </article>
+
+          <article class="archive-card"
+              data-category="creative"
+              data-search="creative design artwork graphics imagination">
+
+              <div class="archive-image">
+                  <img src="public/images/childhood.jpg" alt="Creative artwork">
+                  <span class="archive-number">004</span>
+                  <button class="archive-view" type="button">VIEW RECORD ↗</button>
+              </div>
+
+              <div class="archive-card-info">
+                  <span>BARKADA FEELS</span>
+                  <h3>CHILDHOOD </h3>
+                  <p>Night picnic with my highschool and childhod Friends</p>
+              </div>
+
+          </article>
+
+      </div>
+
+      <!-- EMPTY SEARCH RESULT -->
+      <div class="archive-empty" id="archiveEmpty" hidden>
+          <span>風</span>
+          <h3>NO RECORD FOUND</h3>
+          <p>Try another keyword or choose a different category.</p>
+      </div>
+
+      <!-- IMAGE VIEWER -->
+      <div class="archive-lightbox" id="archiveLightbox" aria-hidden="true">
+
+          <button class="archive-close" id="archiveClose" type="button">×</button>
+
+          <button class="archive-prev" id="archivePrev" type="button">❮</button>
+
+          <div class="archive-preview">
+              <img id="archivePreviewImage" src="" alt="Selected memory">
+              <div class="preview-caption">
+                  <span id="previewCategory"></span>
+                  <h2 id="previewTitle"></h2>
+                  <p id="previewDescription"></p>
+              </div>
+          </div>
+
+          <button class="archive-next" id="archiveNext" type="button">❯</button>
+
+      </div>
+
+  
+  </main>
+
+  <section class="wind-footer">
+        <div class="wind-decoration wind-decoration-one"></div>
+        <div class="wind-decoration wind-decoration-two"></div>
+
+        <div class="theme-footer-content">
+            <span>ROBISOFT PORTFOLIO</span>
+            <h2>MEMORY BREATHING</h2>
+            <p>FIRST FORM: MOMENTS TO REMEMBER</p>
+        </div>
+
+        <div class="memory-line"></div>
+        <span class="memory-footer-motto">
+            CAPTURE. REMEMBER. RELIVE.
+        </span>
+
+        <div class="footer-bottom">
+            <p>© 2026 ROBFORTIN. All Rights Reserved.</p>
+        </div>
+    </section>
+
+  <div class="custom-cursor">⚔</div>
+
+  <div id="elemental-transition">
+    <div class="split-panel panel-left"></div>
+    <div class="split-panel panel-right"></div>
+    <div class="water-wave wave-one"></div>
+    <div class="water-wave wave-two"></div>
+    <div class="water-wave wave-three"></div>
+    <div class="slash-line"></div>
+    <div class="screen-crack"></div>
+    <div class="crack-glow"></div>
+    <div class="elemental-title"></div>
+  </div>
+
+</div>
+
+<script type="importmap">
+{
+  "imports": {
+    "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+    "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+  }
+}
+</script>
+
+<!-- SHARED WEBSITE INTERACTIONS -->
+<script type="module" src="/src/main.js"></script>
+
+<!-- GALLERY INTERACTIONS -->
+<script type="module" src="/src/gallery.js"></script>
+
+</body>
+</html>
